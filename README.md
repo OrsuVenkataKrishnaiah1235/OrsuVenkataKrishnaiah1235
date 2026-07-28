@@ -1,7 +1,8 @@
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Calibiri+Code&weight=1100&size=25&pause=1000&color=9418F7&center=true&vCenter=true&width=600&height=25&lines=Satellite operations Engineer;Deep into Space;VLSI Enthusastic" alt="Typing Animation"></div>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=9418F7&center=true&vCenter=true&width=700&lines=Satellite+Operations+Engineer;Mission+Control+Center+(MCC);Telemetry+%26+Telecommand;Spacecraft+Operations;Deep+Into+Space;VLSI+Enthusiast" alt="Typing SVG" />
+</div>
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 <div >
   
@@ -31,9 +32,13 @@ You can click the "Preview" link to take a look at your changes.
 </p>
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 
-🐱‍💻 GitHub Analytics
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OrsuVenkataKrishnaiah1235&layout=compact&theme=radical" alt="samarasimhapeyala" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=OrsuVenkataKrishnaiah1235&show_icons=true&theme=radical" alt="samarasimhapeyala" /></p>
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=OrsuVenkataKrishnaiah1235&show_icons=true&theme=radical&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=OrsuVenkataKrishnaiah1235&layout=compact&theme=radical&hide_border=true"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OrsuVenkataKrishnaiah1235&theme=github_dark"/>
+</p>
 
 ### 📫 Reach me:
 
@@ -43,5 +48,6 @@ You can click the "Preview" link to take a look at your changes.
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0310.gif" width="1920" />
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Calibiri+Code&weight=800&size=25&pause=1000&color=9418F7&center=true&vCenter=true&width=500&height=25&lines=Thank You:)" alt="Typing Animation" ></div>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=9418F7&center=true&vCenter=true&repeat=true&width=600&lines=Thank+You+for+Visiting;Happy+Coding;Clear+Skies+Ahead;Keep+Exploring+Space" alt="Typing SVG" />
+</div>
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0310.gif" width="1920" />
