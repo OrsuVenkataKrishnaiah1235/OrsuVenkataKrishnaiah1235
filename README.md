@@ -24,10 +24,12 @@
 
 | Company | Role | When | Work |
 |:--|:--|:--|:--|
-| **Digantara**, Bengaluru | Satellite Operations Engineer | Jan 2026 – Present | SCOT mission for space situational awareness: CDR inputs, CONOPS, EM and FM testing, pre-launch readiness, **LEOP on SCOT-2**, Sequence of Operations, routine operations |
-| **Azista Industries**, Hyderabad | Satellite Operations Engineer | Sep 2023 – Dec 2025 | In-orbit LEO operations: health monitoring, command uplink plans, SOPs, telemetry analysis, regression tests, 24/7 anomaly support |
+| **Digantara**, Bengaluru | Satellite Operations Engineer | Jan 2026 – Present<br>**1+ yr** | SCOT mission for space situational awareness: CDR inputs, CONOPS, EM and FM testing, pre-launch readiness, **LEOP on SCOT-2**, Sequence of Operations, routine operations |
+| **Azista Industries**, Hyderabad | Satellite Operations Engineer | Sep 2023 – Dec 2025<br>**2+ yrs** | In-orbit LEO operations: health monitoring, command uplink plans, SOPs, telemetry analysis, regression tests, 24/7 anomaly support |
 
-**Mission phases I have worked in:** CDR → CONOPS → Flatsat testing → EM testing → FM testing → Pre-launch readiness → LEOP → Routine operations
+**Mission phases I have worked in**
+
+<p align="center"><img src="assets/mission-lifecycle.svg" width="100%" alt="Mission phases: Critical Design Review → CONOPS → Flatsat testing → EM testing → FM testing → Pre-launch readiness → LEOP on SCOT-2 → Routine operations" /></p>
 
 ## 🧰 Toolkit
 
