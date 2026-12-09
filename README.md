@@ -8,7 +8,7 @@
 
 <p align="center">
   Satellite mission operations engineer in Bengaluru with <b>3+ years on LEO spacecraft</b>.<br>
-  At <b>Azista</b> I worked on in-orbit operations for over two years. At <b>Digantara</b> I cover the full SCOT mission lifecycle, from CDR and <b>EM and FM testing</b> to <b>LEOP on SCOT-2</b>.
+  At <b>Azista BST Aerospace</b> I worked on in-orbit operations for over two years. At <b>Digantara</b> I cover the full SCOT mission lifecycle, from CDR and <b>EM and FM testing</b> to <b>LEOP on SCOT-2</b>.<br>An ECE graduate, now growing toward <b>systems engineering</b>.
 </p>
 
 <p align="center">
@@ -24,8 +24,8 @@
 
 | Company | Role | When | Work |
 |:--|:--|:--|:--|
-| **Digantara**, Bengaluru | Satellite Operations Engineer | Jan 2026 – Present<br>**1+ yr** | SCOT mission for space situational awareness: CDR inputs, CONOPS, EM and FM testing, pre-launch readiness, **LEOP on SCOT-2**, Sequence of Operations, routine operations |
-| **Azista Industries**, Hyderabad | Satellite Operations Engineer | Sep 2023 – Dec 2025<br>**2+ yrs** | In-orbit LEO operations: health monitoring, command uplink plans, SOPs, telemetry analysis, regression tests, 24/7 anomaly support |
+| **Digantara**, Bengaluru | Satellite Mission Operations Engineer | Jan 2026 – Present<br>**1+ yr** | SCOT mission for space situational awareness: CDR inputs, CONOPS, EM and FM testing, FlatSat command validation, pre-launch readiness, **LEOP on SCOT-2**, Sequence of Operations, routine operations |
+| **Azista BST Aerospace**, Hyderabad | Satellite Operations Engineer | Sep 2023 – Dec 2025<br>**2+ yrs** | In-orbit LEO operations: health monitoring, command uplink plans, SOPs, telemetry analysis, regression tests, 24/7 anomaly support |
 
 **Mission phases I have worked in**
 
@@ -33,11 +33,11 @@
 
 ## 🧰 Toolkit
 
-- **Orbit and pass analysis:** STK (Level-1 certified), GMAT, Gpredict, Skyfield
-- **Ground segment:** CCSDS telemetry and telecommand, SLE protocols, Mission Control Center
-- **Spacecraft subsystems:** CDH, EPS, COMMS, ADCS, TCS
+- **Orbit and pass analysis:** STK (Level-1 certified), GMAT, Gpredict, Skyfield, Orekit (exploring)
+- **Ground segment:** CCSDS telemetry and telecommand, SLE protocols, Mission Control Center, Yamcs
+- **Spacecraft subsystems:** CDH, EPS, COMMS, ADCS, TCS, Payload
 - **RF and interfaces:** UHF, S-band, X-band · I2C, SPI, UART
-- **Code and tools:** Python automation for telemetry and health data, C, GitLab, GUI development, Linux
+- **Code and tools:** Python automation for telemetry and health data, C, GitLab, Tkinter GUI tools, Linux
 
 <p><img src="https://skillicons.dev/icons?i=python,c,linux,ubuntu,git,gitlab,arduino&theme=dark" alt="Python, C, Linux, Ubuntu, Git, GitLab, Arduino" /></p>
 
