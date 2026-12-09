@@ -7,7 +7,7 @@
 <h2 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="26px"> I'm Orsu Venkata Krishnaiah</h2>
 
 <p align="center">
-  Satellite mission operations engineer in Bengaluru with <b>3+ years on LEO spacecraft</b>.<br>
+  Satellite mission operations engineer in India with <b>3+ years on LEO spacecraft</b>.<br>
   At <b>Azista BST Aerospace</b> I worked on in-orbit operations for over two years. At <b>Digantara</b> I cover the full SCOT mission lifecycle, from CDR and <b>EM and FM testing</b> to <b>LEOP on SCOT-2</b>.<br>An ECE graduate, now growing toward <b>systems engineering</b>.
 </p>
 
