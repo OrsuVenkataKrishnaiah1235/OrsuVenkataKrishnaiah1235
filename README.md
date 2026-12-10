@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://orsuvenkatakrishnaiah1235.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Live_site-38E1FF?style=for-the-badge&labelColor=0b1220" /></a>
-  <a href="https://orsuvenkatakrishnaiah1235.github.io/ORSU_Venkata_Krishnaiah_Resume.pdf"><img alt="Résumé" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-FF7A45?style=for-the-badge&labelColor=0b1220" /></a>
+  <a href="https://orsuvenkatakrishnaiah1235.github.io/ORSU_Venkata_Krishnaiah_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-FF7A45?style=for-the-badge&labelColor=0b1220" /></a>
   <a href="https://www.linkedin.com/in/orsu-venkata-krishnaiah/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0b1220" /></a>
   <a href="mailto:orsuvenkatakrishnaiah1235@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-3EE6A0?style=for-the-badge&labelColor=0b1220" /></a>
 </p>
