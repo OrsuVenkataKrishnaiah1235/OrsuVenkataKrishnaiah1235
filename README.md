@@ -25,7 +25,7 @@
 | Company | Role | When | Work |
 |:--|:--|:--|:--|
 | **Digantara**, Bengaluru | Satellite Mission Operations Engineer | Jan 2026 – Present<br>**1+ yr** | SCOT mission for space situational awareness: CDR inputs, CONOPS, EM and FM testing, FlatSat command validation, pre-launch readiness, **LEOP on SCOT-2**, Sequence of Operations, routine operations |
-| **Azista BST Aerospace**, Hyderabad | Satellite Operations Engineer | Sep 2023 – Dec 2025<br>**2+ yrs** | In-orbit LEO operations: health monitoring, command uplink plans, SOPs, telemetry analysis, regression tests, 24/7 anomaly support |
+| **Azista BST Aerospace**, Hyderabad | Satellite Operations Engineer | Sep 2023 – Dec 2025<br>**2+ yrs** | In-orbit LEO operations: health monitoring, command uplink plans, SOPS, telemetry analysis, regression tests, 24/7 anomaly support |
 
 **Mission phases I have worked in**
 
