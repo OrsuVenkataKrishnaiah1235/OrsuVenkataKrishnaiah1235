@@ -37,7 +37,7 @@ At **Azista BST Aerospace** I worked on in-orbit operations for over two years. 
 | [Router1-3-using-verilog](https://github.com/OrsuVenkataKrishnaiah1235/Router1-3-using-verilog) | 1x3 router in Verilog with FIFO, FSM, register and synchronizer blocks. Verified in Questasim, synthesized with Xilinx ISE |
 | [Btech_Projects](https://github.com/OrsuVenkataKrishnaiah1235/Btech_Projects) | Even parity generator in NORA dynamic CMOS, Arduino fan speed controller, and two machine learning projects |
 
-Practice code: [C](https://github.com/OrsuVenkataKrishnaiah1235/C-Programming) · [Python](https://github.com/OrsuVenkataKrishnaiah1235/Python-Programming) · [SystemVerilog](https://github.com/OrsuVenkataKrishnaiah1235/System-Verilog) · [Verilog RTL](https://github.com/OrsuVenkataKrishnaiah1235/RTL-Coding)
+Practice code: [C](https://github.com/OrsuVenkataKrishnaiah1235/C-Programming) · [Python](https://github.com/OrsuVenkataKrishnaiah1235/Python-Programming) · [SystemVerilog](https://github.com/OrsuVenkataKrishnaiah1235/System-Verilog) · [Verilog RTL](https://github.com/OrsuVenkataKrishnaiah1235/RTL-Coding) · [Arduino projects](https://github.com/OrsuVenkataKrishnaiah1235/Embedded_Systems_ST_Projects)
 
 ## Education
 
