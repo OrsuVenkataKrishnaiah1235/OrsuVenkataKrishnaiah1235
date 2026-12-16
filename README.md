@@ -48,4 +48,4 @@ Practice code: [C](https://github.com/OrsuVenkataKrishnaiah1235/C-Programming) �
 
 Email **orsuvenkatakrishnaiah1235@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/orsu-venkata-krishnaiah/).
 
-*Not every AOS pass brings a signal. Keep tracking.* 🛰️
+*Not every pass brings a signal. Keep tracking.* 🛰️
