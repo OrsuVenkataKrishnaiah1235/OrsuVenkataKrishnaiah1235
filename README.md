@@ -48,4 +48,4 @@ Practice code: [C](https://github.com/OrsuVenkataKrishnaiah1235/C-Programming) �
 
 Email **orsuvenkatakrishnaiah1235@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/orsu-venkata-krishnaiah/).
 
-*Not every pass brings a signal. Keep tracking.* 🛰️
+*Long nights, quiet passes, safe spacecraft. I keep the mission flying.* 🛰️
