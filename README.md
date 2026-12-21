@@ -17,7 +17,7 @@ At **Azista BST Aerospace** I worked on in-orbit operations for over two years. 
 
 | Company | Role | When | Work |
 |:--|:--|:--|:--|
-| **Digantara**, Bengaluru | Satellite Mission Operations Engineer | Jan 2026 – Present | SCOT mission for space situational awareness: CDR inputs, CONOPS, Sequences of Operations, FlatSat command validation, FlatSat emulator protocol, EM and FM testing, Python image reconstruction tool for EM testing, Python telemetry GUI, pre-launch readiness, **LEOP on SCOT-2 (30+ days, through commissioning to normal operations)**, daily operations |
+| **Digantara**, Bengaluru | Satellite Mission Operations Engineer | Jan 2026 – Present | SCOT mission for space situational awareness: CDR inputs, CONOPS, Sequences of Operations, FlatSat command validation, FlatSat emulator protocol (PCP and TCP, command and telemetry packets), EM and FM testing, Python image reconstruction tool for EM testing, Python telemetry GUI, pre-launch readiness, **LEOP on SCOT-2 (30+ days, through commissioning to normal operations)**, daily operations |
 | **Azista BST Aerospace**, Hyderabad | Satellite Operations Engineer | Sep 2023 – Dec 2025 | In-orbit LEO operations: health monitoring, command uplinks, SOPS, telemetry analysis, regression tests, Python eclipse tracker, Python ground pass predictor, automatic satellite tracker, 24/7 anomaly support |
 
 <p align="center"><img src="assets/mission-lifecycle.svg" width="100%" alt="Mission phases: Critical Design Review, CONOPS, FlatSat testing, EM testing, FM testing, pre-launch readiness, LEOP on SCOT-2, routine operations" /></p>
